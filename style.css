@@ -70,6 +70,12 @@ header {
     display: flex;                  /* 子要素を横並びにする */
     justify-content: space-between; /* 子要素を左と右に配置 */
     align-items: center;            /* 縦方向の位置を中央に揃える */
+    /* ヘッダーの固定 */
+    position: sticky;               /* スクロールしても上に貼りつく */
+    top: 0;                         /* 画面のいちばん上で止まる */
+    background-color: var(--bg);
+    z-index: 10;                    /* ほかの要素より手前に表示する */
+    border-bottom: 1px solid var(--sub);
 }
 
 /* アイコンとタイトル */
@@ -103,6 +109,7 @@ header img {
 
 section {
     padding: 12px 0;
+    scroll-margin-top: 100px;
 }
 
 /* 制作物 */
@@ -149,5 +156,17 @@ footer {
     header {
         flex-direction: column;     /* 縦並び */
         align-items: flex-start;    /* 左端にそろえる */
+    }
+
+    nav {
+        align-self: flex-end;   /* navは右揃え */
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    header img {
+    width: 64px;
     }
 }
