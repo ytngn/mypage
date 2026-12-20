@@ -1,10 +1,41 @@
-/* #region ヘッダー */
+/* #region 共通設定 -------------------- */
+:root {                   
+    /* 
+        「:root」：ページ全体を表すセレクタ
+        「--名前: 値;」：定義
+        「var(--名前)」：呼び出し
+     */
+    --bg: #f5f2ee;      /* 背景（クリーム） */
+    --text: #2b2222;    /* 文字（こげ茶） */
+    --accent: #5a2424; /* アクセント（えんじ） */
+    --sub: #a89f97;     /* 補助（グレー） */
+    --font-en: "Cormorant Garamond", "Noto Serif JP", serif;    /* 英字フォント */
+    --font-ja: "Noto Serif JP", serif;  /* 日本語フォント */
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-ja);
+}
+
+h1, h2, nav {
+    font-family: var(--font-en);
+}
+
+a {
+    color: var(--accent);
+}
+/* #endregion */
+
+/* #region ヘッダー -------------------- */
 header {
     display: flex;  /* 子要素を横並びにする */
     justify-content: space-between; /* 子要素を左と右に配置 */
     align-items: center;    /* 縦方向の位置を中央に揃える */
 }
 
+/* アイコンとタイトル */
 .title {
     display: flex;
     align-items: center;
