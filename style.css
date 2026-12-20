@@ -138,3 +138,20 @@ footer {
     text-align: center;
 }
 /* #endregion */
+
+/* #region スマホ対応 ---------------------------------------- */
+@media (max-width: 600px) {
+    /* 画面の幅が 600px 以下のときに適用（スマホは大体360~430） */
+    header {
+        flex-direction: column;     /* 縦並び */
+        align-items: flex-start;    /* 左端にそろえる */
+    }
+    
+    header img {
+        width: 64px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+}
