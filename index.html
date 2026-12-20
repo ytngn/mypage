@@ -64,18 +64,54 @@
             <!-- Skills -->
             <section id="skills">
                 <h2>Skills</h2>
-                <ul>
-                    <li>HTML / CSS / JavaScript</li>
+                <ul class="inline-list tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
                     <li>Python</li>
-                    <li>C / C# / C++</li>
+                    <li>C</li>
+                    <li>C#</li>
+                    <li>C++</li>
                     <li>Java</li>
-                    <li>Unity / Blender</li>
+                    <li>Unity</li>
+                    <li>Blender</li>
                 </ul>
             </section>
 
             <!-- Works -->
             <section id="works">
                 <h2>Works</h2>
+                <div class="works-list">            <!-- カードを並べる親 -->
+                    <article class="work-card">   <!-- カード1枚 -->
+                        <video src="video/Bring-it-back.mp4" autoplay muted loop playsinline></video>
+                        <h3>Bring it Back!</h3>
+                        <p>3D空間での「人の認知と記憶」に着目した、3D間違い探しゲーム。</p>
+                        <ul class="inline-list tags">
+                            <li>Unity</li>
+                            <li>C#</li>
+                        </ul>
+                    </article>
+
+                    <article class="work-card">
+                        <video src="video/EscapePlanet.mp4" autoplay muted loop playsinline></video>
+                        <h3>Escape Planet</h3>
+                        <p>ギミックを避けながらゴールを目指す、2D横スクロールのダンジョン脱出ゲーム。</p>
+                        <ul class="inline-list tags">
+                            <li>Unity</li>
+                            <li>C#</li>
+                        </ul>
+                    </article>
+
+                    <article class="work-card">
+                        <img src="img/portfolio.png" alt="ポートフォリオサイトのトップ画面">
+                        <h3>Portfolio MyPage</h3>
+                        <p>HTMLとCSSを用いて1から自分の手で制作した、ポートフォリオサイト。</p>
+                        <ul class="inline-list tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </article>
+                </div>
             </section>
 
             <!-- Contact -->

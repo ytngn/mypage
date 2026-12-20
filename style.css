@@ -9,6 +9,7 @@
     --text: #2b2222;    /* 文字（こげ茶） */
     --accent: #5a2424;  /* アクセント（えんじ） */
     --sub: #a89f97;     /* 補助（グレー） */
+    --white: #fff;
     --font-en: "Cormorant Garamond", "Noto Serif JP", serif;    /* 英字フォント */
     --font-ja: "Noto Serif JP", serif;                          /* 日本語フォント */
 }
@@ -56,6 +57,7 @@ dd {
     gap: 24px;
     list-style: none;
     padding: 0; /* ulが最初から持っている左の余白 */
+    flex-wrap: wrap;    /* 折り返す */
 }
 /* #endregion */
 
@@ -84,6 +86,9 @@ header img {
     font-family: var(--font-en);
     font-size: 1.2rem;      /* 1remを基準にした大きさ */
 }
+.hero p {
+    margin: 0.6em 0;
+}
 
 .label {
     display: block;         /* blockで一行を占め、改行される */
@@ -94,5 +99,42 @@ header img {
 
 section {
     padding: 12px 0;
+}
+
+/* 制作物 */
+.works-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.work-card {
+    background-color: var(--white);
+    border: 1px solid var(--sub);
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.work-card img, .work-card video {
+    width: 100%;            /* カードの幅いっぱい */
+    aspect-ratio: 16 / 9;   /* 縦横比 */
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;    /* 角の丸み */
+}
+
+.tags {
+    gap: 12px;
+}
+/* タグを錠剤型の枠で囲む */
+.tags li {
+    padding: 2px 10px;
+    border: 1px solid var(--accent);
+    border-radius: 16px;
+    font-size: 0.85rem;
+}
+
+footer {
+    text-align: center;
 }
 /* #endregion */
