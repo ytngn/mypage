@@ -1,0 +1,26 @@
+/* #region ヘッダー */
+header {
+    display: flex;  /* 子要素を横並びにする */
+    justify-content: space-between; /* 子要素を左と右に配置 */
+    align-items: center;    /* 縦方向の位置を中央に揃える */
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 12px;  /* 子要素同士の間隔 */
+}
+
+/* アイコン画像 */
+header img {
+    width: 100px;
+}
+
+/* ナビゲーション */
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    padding: 0; /* ulが最初から持っている左の余白 */
+}
+/* #endregion */
