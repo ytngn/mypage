@@ -65,7 +65,19 @@ nav ul {
 /* #endregion */
 
 /* #region body -------------------- */
+.hero {
+    font-family: var(--font-en);
+    font-size: 1.2rem;      /* 1remを基準にした大きさ */
+}
+
+.label {
+    display: block;         /* blockで一行を占め、改行される */
+    font-size: 1rem;
+    color: var(--accent);
+    letter-spacing: 0.2em;  /* 文字の間隔 */
+}
+
 section {
-    padding: 80px 0;
+    padding: 12px 0;
 }
 /* #endregion */
