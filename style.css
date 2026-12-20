@@ -14,6 +14,10 @@
     --font-ja: "Noto Serif JP", serif;                          /* 日本語フォント */
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* レイアウト設定 */
 header, main, footer {
     /* ページの中身を中央に寄せる */
@@ -145,13 +149,5 @@ footer {
     header {
         flex-direction: column;     /* 縦並び */
         align-items: flex-start;    /* 左端にそろえる */
-    }
-    
-    header img {
-        width: 64px;
-    }
-
-    h1 {
-        font-size: 1.6rem;
     }
 }
