@@ -7,10 +7,18 @@
      */
     --bg: #f5f2ee;      /* 背景（クリーム） */
     --text: #2b2222;    /* 文字（こげ茶） */
-    --accent: #5a2424; /* アクセント（えんじ） */
+    --accent: #5a2424;  /* アクセント（えんじ） */
     --sub: #a89f97;     /* 補助（グレー） */
     --font-en: "Cormorant Garamond", "Noto Serif JP", serif;    /* 英字フォント */
-    --font-ja: "Noto Serif JP", serif;  /* 日本語フォント */
+    --font-ja: "Noto Serif JP", serif;                          /* 日本語フォント */
+}
+
+/* レイアウト設定 */
+header, main, footer {
+    /* ページの中身を中央に寄せる */
+    max-width: 960px;   /* 幅の上限 */
+    margin: 0 auto;     /* 外側の余白(上下・左右） */
+    padding: 0 24px;    /* 内側の余白(上下・左右） */
 }
 
 body {
@@ -24,15 +32,15 @@ h1, h2, nav {
 }
 
 a {
-    color: var(--accent);
+    color: var(--accent);   /* リンクの文字色 */
 }
 /* #endregion */
 
-/* #region ヘッダー -------------------- */
+/* #region header -------------------- */
 header {
-    display: flex;  /* 子要素を横並びにする */
+    display: flex;                  /* 子要素を横並びにする */
     justify-content: space-between; /* 子要素を左と右に配置 */
-    align-items: center;    /* 縦方向の位置を中央に揃える */
+    align-items: center;            /* 縦方向の位置を中央に揃える */
 }
 
 /* アイコンとタイトル */
@@ -47,11 +55,17 @@ header img {
     width: 100px;
 }
 
-/* ナビゲーション */
+/* 目次 */
 nav ul {
     display: flex;
     gap: 24px;
     list-style: none;
     padding: 0; /* ulが最初から持っている左の余白 */
+}
+/* #endregion */
+
+/* #region body -------------------- */
+section {
+    padding: 80px 0;
 }
 /* #endregion */
