@@ -1,4 +1,4 @@
-/* #region 共通設定 -------------------- */
+/* #region 共通設定 ---------------------------------------- */
 :root {                   
     /* 
         「:root」：ページ全体を表すセレクタ
@@ -34,9 +34,32 @@ h1, h2, nav {
 a {
     color: var(--accent);   /* リンクの文字色 */
 }
+
+dl {
+    display: grid;  /* 横並び */
+    grid-template-columns: max-content 1fr; /* 列の幅 */
+    gap: 8px 16px;  /* 子要素同士の間隔 */
+}
+dt::before {
+    content: " - ";
+}
+dt::after {
+    content: ":";
+}
+dd {
+    margin: 0;
+}
+
+/* 横並びリスト */
+.inline-list {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    padding: 0; /* ulが最初から持っている左の余白 */
+}
 /* #endregion */
 
-/* #region header -------------------- */
+/* #region header ---------------------------------------- */
 header {
     display: flex;                  /* 子要素を横並びにする */
     justify-content: space-between; /* 子要素を左と右に配置 */
@@ -47,24 +70,16 @@ header {
 .title {
     display: flex;
     align-items: center;
-    gap: 12px;  /* 子要素同士の間隔 */
+    gap: 12px;
 }
 
 /* アイコン画像 */
 header img {
     width: 100px;
 }
-
-/* 目次 */
-nav ul {
-    display: flex;
-    gap: 24px;
-    list-style: none;
-    padding: 0; /* ulが最初から持っている左の余白 */
-}
 /* #endregion */
 
-/* #region body -------------------- */
+/* #region body ---------------------------------------- */
 .hero {
     font-family: var(--font-en);
     font-size: 1.2rem;      /* 1remを基準にした大きさ */
