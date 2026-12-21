@@ -1,6 +1,6 @@
 # ytngn — Portfolio
 
-<img src="img/portfolio.png"　alt="トップページのスクリーンショット">
+<img src="img/portfolio.png" alt="トップページのスクリーンショット">
 
 永野裕翔（Yuto Nagano）のポートフォリオサイト。
 フレームワークやテンプレートを使わず、HTML と CSS だけで一から制作した。
