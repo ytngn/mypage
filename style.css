@@ -150,7 +150,7 @@ section {
     font-size: 0.85rem;
 }
 
-.keywords li{
+.keywords li {
     border: none;
     background-color: var(--beige);
     color: var(--text);
@@ -158,6 +158,10 @@ section {
 
 footer {
     text-align: center;
+    border-top: 1px solid var(--sub);
+    padding: 24px;
+    font-size: 0.8rem;
+    color: var(--text);
 }
 /* #endregion */
 
@@ -178,7 +182,7 @@ footer {
     }
 
     header img {
-    width: 64px;
+        width: 64px;
     }
 }
 /* #endregion */
