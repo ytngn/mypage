@@ -10,6 +10,7 @@
     --accent: #5a2424;  /* アクセント（えんじ） */
     --sub: #a89f97;     /* 補助（グレー） */
     --white: #fff;
+    --beige: #ebe5df;   /* ベージュ */
     --font-en: "Cormorant Garamond", "Noto Serif JP", serif;    /* 英字フォント */
     --font-ja: "Noto Serif JP", serif;                          /* 日本語フォント */
 }
@@ -94,7 +95,7 @@ header img {
 /* #region body ---------------------------------------- */
 .hero {
     font-family: var(--font-en);
-    font-size: 1.2rem;      /* 1remを基準にした大きさ */
+    font-size: 1.3rem;      /* 1remを基準にした大きさ */
 }
 .hero p {
     margin: 0.6em 0;
@@ -107,8 +108,12 @@ header img {
     letter-spacing: 0.2em;  /* 文字の間隔 */
 }
 
+p.label {   /* pに付けるlabelだけに適用される */
+    font-size: 0.8rem;
+}
+
 section {
-    padding: 12px 0;
+    padding: 24px 0;
     scroll-margin-top: 100px;
 }
 
@@ -145,6 +150,12 @@ section {
     font-size: 0.85rem;
 }
 
+.keywords li{
+    border: none;
+    background-color: var(--beige);
+    color: var(--text);
+}
+
 footer {
     text-align: center;
 }
@@ -170,3 +181,4 @@ footer {
     width: 64px;
     }
 }
+/* #endregion */
