@@ -95,7 +95,7 @@ header img {
 /* #region body ---------------------------------------- */
 .hero {
     font-family: var(--font-en);
-    font-size: 1.3rem;      /* 1remを基準にした大きさ */
+    font-size: 1.2rem;      /* 1remを基準にした大きさ */
 }
 .hero p {
     margin: 0.6em 0;
